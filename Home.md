@@ -35,6 +35,7 @@
 ## 添付プログラムの動かし方
 事前に幾つかパッケージを入れる必要がある：
 * python2.7-dev
+* numpy
 * matplotlib
 * Git
 
@@ -43,6 +44,8 @@
     git clone https://github.com/ysasaki6023/NNN.git
 
 プログラムは、pythonのラッパからc++のプログラムを呼び出すような構造になっている。そのためまずは、c++ファイルをコンパイルし、soファイルを作成。その後、Pythonファイルを実行する。
+
+Makefileは単純な書き方しかしておらず、各自の環境に応じて環境変数を書き換えることが必要。
 
     make clean
     make
