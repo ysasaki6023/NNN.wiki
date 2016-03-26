@@ -28,6 +28,14 @@
 * python2.7-dev
 * matplotlib
 * Git
-以上をインストールした後、まずは以下のコマンドでGitHubより開発中のコードをダウンロード
 
-実行は、本GitHub
+以上をインストールした後、まずは以下のコマンドでGitHubより開発中のコードをダウンロードする
+
+    git clone https://github.com/ysasaki6023/NNN.git
+
+プログラムは、pythonのラッパからc++のプログラムを呼び出すような構造になっている。そのためまずは、c++ファイルをコンパイルし、soファイルを作成。その後、Pythonファイルを実行する。
+
+    make clean
+    make
+    python test.py
+
